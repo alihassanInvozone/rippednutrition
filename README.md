@@ -61,6 +61,10 @@ Inventory is stored as **stock** on each **product variant** (e.g. per size or f
    - Change the number in the **Stock** field and click **Update** to save.  
    - New products and variants must still be created in Django Admin; the portal only updates **stock** for existing variants.
 
+## Deploy (production)
+
+See **[DEPLOY.md](./DEPLOY.md)** — Docker Compose runs **PostgreSQL**, **Django**, and **Nginx** + built **React** app. From the `deploy/` folder: copy `.env.example` to `.env`, edit, then `docker compose up -d --build`.
+
 ## Tech Stack
 
 - **Frontend**: React 18, Vite, React Router, Tailwind CSS
