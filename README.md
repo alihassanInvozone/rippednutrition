@@ -63,7 +63,7 @@ Inventory is stored as **stock** on each **product variant** (e.g. per size or f
 
 ## Deploy (production)
 
-See **[DEPLOY.md](./DEPLOY.md)** — Docker Compose runs **PostgreSQL**, **Django**, and **Nginx** + built **React** app. From the `deploy/` folder: copy `.env.example` to `.env`, edit, then `docker compose up -d --build`.
+See **[DEPLOY.md](./DEPLOY.md)** — deploy **PostgreSQL**, **Django**, and **React** on **[Railway](https://railway.app)** (GitHub-connected). Set **`VITE_API_URL`** on the frontend build to your Railway API URL (e.g. `https://your-api.up.railway.app/api`).
 
 ## Tech Stack
 
